@@ -3,6 +3,7 @@
    ======================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Special+Elite&display=swap');
 
 :root {
   --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -100,7 +101,7 @@ body {
   font-size: clamp(0.55rem, 0.75vw, 0.72rem);
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: lowercase;
+  text-transform: none;
   color: rgba(255, 255, 255, 0.82);
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
@@ -328,8 +329,8 @@ header.flocus-header {
 }
 
 .floating-pill-btn.active {
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   background: #7c3aed;
   color: #ffffff;
   box-shadow: 0 2px 10px rgba(124, 58, 237, 0.5);
@@ -338,7 +339,7 @@ header.flocus-header {
 /* Floating Bottom Left Tools */
 .floating-bottom-left {
   position: fixed;
-  bottom: 0.6rem;
+  bottom: 0.35rem;
   left: 3.1vw;
   z-index: 50;
   display: flex;
@@ -364,7 +365,7 @@ header.flocus-header {
   transform: scale(1.1);
 }
 
-.flocus-nav-dock {
+.flocus-nav-dock.fixed {
   right: 3.1vw;
   bottom: 0.35rem;
 }
@@ -433,9 +434,9 @@ header.flocus-header {
     height: 36px;
   }
 
-  .flocus-nav-dock {
+  .flocus-nav-dock.fixed {
     right: 0.5rem;
-    bottom: 0.2rem;
+    bottom: 0.35rem;
   }
 
   .floating-pill-nav {
@@ -443,13 +444,13 @@ header.flocus-header {
   }
 
   .floating-pill-btn {
-    width: 34px;
+    width: 36px;
     height: 36px;
   }
 
   .floating-pill-btn.active {
-    width: 40px;
-    height: 40px;
+    width: 36px;
+    height: 36px;
   }
 }
 

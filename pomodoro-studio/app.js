@@ -420,7 +420,7 @@ const DEFAULT_STATE = {
     autoStartFocus: false,
     alarmSound: 'soft_chime',
     alarmVolume: 0.8,
-    theme: 'lofi-sunset-room',
+    theme: 'autumn-canopy',
     bgBlur: 0,
     bgDim: 0.35
   },
@@ -1164,7 +1164,7 @@ async function openFloatingTimer() {
     });
 
     const pipDoc = floatingTimerWindow.document;
-    pipDoc.title = 'ha-ri | Pomodoro Timer';
+    pipDoc.title = 'ha-ri | Focus Timer';
     pipDoc.head.innerHTML = `
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1193,7 +1193,7 @@ async function openFloatingTimer() {
     `;
     pipDoc.body.innerHTML = `
       <main class="pip-shell">
-        <header class="pip-titlebar"><span class="pip-titlebar-mark"></span><span>ha-ri · Pomodoro</span></header>
+        <header class="pip-titlebar"><span class="pip-titlebar-mark"></span><span>ha-ri · Focus</span></header>
         <section class="pip-stage" aria-label="Floating Pomodoro timer">
           <div class="pip-mode" id="pip-mode"></div>
           <div class="pip-digits" id="pip-timer-digits"></div>
@@ -1279,7 +1279,7 @@ function renderTimerDisplay() {
   }
 
   const modeLabels = { focus: t('focus'), shortBreak: t('shortBreak'), longBreak: t('longBreak') };
-  document.title = `${formatTime(state.timer.timeLeft)} - ${modeLabels[state.timer.mode]} | Pomodoro Studio`;
+  document.title = `${formatTime(state.timer.timeLeft)} - ${modeLabels[state.timer.mode]} | ha-ri`;
   renderStreakDisplay();
 }
 
